@@ -104,7 +104,7 @@ This prints `1`, `2`, `4`, and `5`; the iteration for LED channel `3` is skipped
 
 ## Practice Tutorials
 
-1. Check whether an integer is positive, negative, or zero.
+1. Check whether an integer is positive, negative, or zero using python.
 2. Print all even numbers from 1 to 20.
 3. Use a `while` loop to print a countdown.
 4. Print a multiplication table using nested loops.
