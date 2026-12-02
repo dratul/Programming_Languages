@@ -7,7 +7,7 @@ Control flow determines which statements run and how often they run. Python uses
 An `if` statement runs its indented block when its condition is true. Use `elif` for another condition and `else` for the remaining case:
 
 ```python
-battery_percent = int(input("Enter phone battery percentage: "))
+battery_percent = input("Enter phone battery percentage: ")
 
 if battery_percent >= 80:
     print("Battery status: Good")
