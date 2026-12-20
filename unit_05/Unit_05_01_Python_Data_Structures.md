@@ -130,8 +130,8 @@ print(morning_channels - evening_channels)  # Channels in morning only
 
 Use a set for unique membership or duplicate removal. Do not depend on set display order when printing or using the values.
 
-### Choosing a Data Structure
-
+### compare/Choosing a Data Structure
+All four data structures can be compared as below
 | Structure | Ordered? | Mutable? | Typical use |
 | --- | :---: | :---: | --- |
 | List | Yes | Yes | Ordered collection that changes |
