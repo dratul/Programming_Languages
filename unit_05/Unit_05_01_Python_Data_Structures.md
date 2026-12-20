@@ -57,7 +57,7 @@ Ravi
 
 ## Tuples
 
-A tuple is similar to a list, but it is immutable. Once created, its values cannot be changed.
+A tuple is similar to a list, but it is immutable (means Once created, its values cannot be changed).
 
 ```python
 delhi_coordinates = (28.61, 77.21)
