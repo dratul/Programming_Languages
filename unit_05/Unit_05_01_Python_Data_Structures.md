@@ -15,7 +15,7 @@ Python data structures help store and organize data. In this unit, we study the 
 
 ## Lists
 
-A list is an ordered collection of values. Lists are mutable, meaning we can change their contents after creation.
+A list is an ordered collection of values. Lists are mutable ( meaning we can change their contents after creation ).
 
 ```python
 solar_readings = [10, 20, 30, 40]
