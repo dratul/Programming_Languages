@@ -3,7 +3,7 @@
 NumPy is a Python library used for numerical computing. It provides efficient arrays and functions for mathematical operations for fast numerical computing. Its main object is the ndarray (ndimensional array): a grid of values of one data type stored together in memory, on which arithmetic works
 element by element without writing loops.
 
-## Installing NumPy
+## Syntax
 
 Run this command in a terminal or command prompt, not in the Python interpreter:
 
@@ -17,10 +17,10 @@ To check that NumPy is installed and display its version, run:
 python -c "import numpy as np; print(np.__version__)"
 ```
 
-## Creating a NumPy Array
+### Creating a NumPy Array
 
 ```python
-import numpy as np
+import numpy as np (*np is the usual short name*)
 
 solar_panel_readings = np.array([1, 2, 3, 4, 5])
 print(solar_panel_readings)
