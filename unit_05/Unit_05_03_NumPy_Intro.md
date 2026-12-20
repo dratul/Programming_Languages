@@ -20,7 +20,7 @@ python -c "import numpy as np; print(np.__version__)"
 ### Creating a NumPy Array
 
 ```python
-import numpy as np (*np is the usual short name*)
+import numpy as np #(np is the usual short name)
 
 solar_panel_readings = np.array([1, 2, 3, 4, 5])
 print(solar_panel_readings)
