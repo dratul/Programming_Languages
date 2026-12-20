@@ -85,6 +85,47 @@ return 0;
 The function prints `100`, but `main` still prints `5` because `value` is a copy.
 
 ---
+
+## Function Design and Scope
+
+A useful function should have one clear task. The return type and parameters describe how data enters and leaves the function.
+
+| Function part | Example | Question it answers |
+| --- | --- | --- |
+| Prototype | `int add(int a, int b);` | What name and types does the caller use? |
+| Call | `sum = add(x, y);` | What actual values are sent? |
+| Definition | `int add(int a, int b) { return a + b; }` | How is the result calculated? |
+
+A variable declared inside a function is local: it exists only while that function is executing. Separate functions should communicate through parameters and return values rather than by relying on many global variables.
+
+### Passing the Same Data with and without `return`
+
+```c
+void print_grade(int marks)
+{
+    printf("Marks: %d\n", marks);
+}
+
+int double_marks(int marks)
+{
+    return marks * 2;
+}
+```
+
+`print_grade()` only performs an action, so it returns `void`. `double_marks()` produces a result, so it returns `int`.
+
+### Call by Value in a Small Trace
+
+```text
+main:        number = 5
+try_to_change(number)  -> copy value 5 into parameter
+inside:      value = 100
+return
+main:        number remains 5
+```
+
+To change a caller's variable in C, a later chapter uses pointer parameters. Call by value alone does not modify the original argument.
+
 ### Example: Find the Largest Visitor Group
 
 ```c

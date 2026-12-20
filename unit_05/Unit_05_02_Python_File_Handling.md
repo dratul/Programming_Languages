@@ -81,6 +81,31 @@ with open("data.csv", "r") as file:
 
 The `with` statement automatically closes the file after reading or writing, even if an error occurs inside the block.
 
+Use `encoding="utf-8"` for text files containing Indian or international characters:
+
+```python
+with open("students.txt", "w", encoding="utf-8") as file:
+    file.write("Asha, 85\n")
+    file.write("ऋचा, 78\n")
+
+with open("students.txt", "r", encoding="utf-8") as file:
+    print(file.read())
+```
+
+For a CSV file, treat the first row as a header when it contains column names. Python stores CSV values as strings, so convert numeric text with `int()` or `float()` before calculation:
+
+```python
+import csv
+
+with open("data.csv", "r", encoding="utf-8", newline="") as file:
+    rows = csv.reader(file)
+    header = next(rows)
+    for row in rows:
+        city = row[0]
+        rainfall = float(row[1])
+        print(city, rainfall)
+```
+
 ## Key Points
 
 * `"w"` writes a file and overwrites old content.

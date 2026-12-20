@@ -290,6 +290,30 @@ int main(void) {
 | **Reverse** | Swap `arr[i]` with `arr[n - 1 - i]` up to `n / 2` |
 | **Linear Search** | Compare each element against `target` |
 
+## Array Safety and Time Complexity
+
+Valid array indexes run from `0` to `n - 1`. C does not stop automatically when a loop uses an index outside that range:
+
+```c
+int marks[5] = {72, 81, 67, 90, 75};
+
+for (int i = 0; i < 5; i++) {
+    printf("%d ", marks[i]);
+}
+```
+
+The loop must not use `i <= 5`, because `marks[5]` is outside the allocated array. Reading or writing out-of-bounds memory is undefined behavior.
+
+For `N` array elements:
+
+| Operation | Typical work |
+| --- | --- |
+| Traversal | At most `N` elements |
+| Sum or average | At most `N` elements |
+| Linear search | `N` comparisons in the worst case |
+
+Linear search is suitable for a small unsorted array. It checks elements one by one until the target is found.
+
 ## Practice Tutorials
 
 1. Declare an array of five integers and initialize it.
@@ -298,7 +322,7 @@ int main(void) {
 4. Find the sum and average of values stored in an array.
 5. Count how many array elements are greater than a value entered by the user.
 6. Read five rainfall readings for a local weather station into an array and print their sum and average.
-7. Save marks otained and total marks of a students in five subjects in an array. Print their sum, average and percentage.
+7. Save marks obtained for five subjects in an array. Print their sum, average, and percentage.
 8. Find the largest and smallest visitor counts among several Indian heritage sites.
 
 ---

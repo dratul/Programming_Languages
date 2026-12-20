@@ -94,6 +94,21 @@ This prints `1`, `2`, `4`, and `5`; the iteration for LED channel `3` is skipped
 5
 ```
 
+### Loop and Condition Selection
+
+* Use `for` with `range()` when the number of repetitions is known.
+* Use `while` when repetition continues until a changing condition becomes false.
+* Use `if` for a one-off decision, `elif` for several mutually tested alternatives, and `else` for the final alternative.
+
+```python
+count = 1
+while count <= 3:
+    print("Reading", count)
+    count += 1
+```
+
+Keep the loop update visible. Without `count += 1`, a `while count <= 3` loop could continue forever.
+
 ## Key Points
 
 * Indentation defines the blocks belonging to `if` statements and loops.

@@ -50,6 +50,27 @@ plt.show()
 The plot shows the monthly temperatures rising from January through March,
 then falling slightly in April.
 
+## Comparing Two Lines
+
+```python
+import matplotlib.pyplot as plt
+
+months = ["Jan", "Feb", "Mar", "Apr"]
+jhansi = [18, 22, 25, 23]
+bhopal = [20, 23, 27, 25]
+
+plt.plot(months, jhansi, label="Jhansi")
+plt.plot(months, bhopal, label="Bhopal")
+plt.title("Monthly Temperature Comparison")
+plt.xlabel("Month")
+plt.ylabel("Temperature (°C)")
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+
+`label` gives each line a name, `legend()` displays those names, and `grid(True)` makes visual comparison easier.
+
 ## Why Use Matplotlib?
 
 Matplotlib helps present data clearly. Graphs are useful for comparing trends, analyzing sensor readings, and reporting results in projects.

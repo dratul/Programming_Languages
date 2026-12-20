@@ -127,6 +127,23 @@ add variants.
 
 Each unit topic in this repository is paired with at least two beginner-friendly tutorial examples so the concept is practiced more than once.
 
+## Syllabus alignment and additional study material
+
+The uploaded syllabus separates required core concepts from optional depth. The
+chapters follow that boundary:
+
+| Area | Required syllabus coverage | Additional beginner-safe material |
+| --- | --- | --- |
+| Unit 1 — C basics | Structure, compilation, I/O, data types, operators, and conversion | Input validation, short-circuit evaluation, precedence, integer division, and `scanf`/formatting guidance |
+| Unit 2 — C control flow | Selection, loops, break/continue, functions, call by value, and simple recursion | Function scope and prototypes, loop selection, recursive call chains, base cases, and stack-overflow awareness |
+| Unit 3 — C data handling | 1D arrays, string functions, pointers as a concept, structures, and file I/O | Array bounds, linear-search cost, safe `fgets`, structure examples, and checked `fopen` usage |
+| Unit 4 — Python basics | Variables, data types, I/O, operators, control flow, and functions | Loop selection, indentation rules, default arguments, traceable examples, and C/Python syntax comparison |
+| Unit 5 — Python applications | Lists, tuples, dictionaries, sets, text/CSV files, NumPy, Matplotlib, and a sensor mini-demo | Set operations, structure selection, NumPy shape/axis behavior, plotting labels/legends, and end-to-end sensor simulation |
+
+This is a minimum-aligned study resource, not an expansion into advanced C
+memory management or Python internals. Advanced pointer arithmetic and machine
+learning frameworks are intentionally treated only as optional context.
+
 ## Maintainer Check
 
 Run the repository checks from the root folder with Python 3:

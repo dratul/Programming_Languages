@@ -66,6 +66,26 @@ print(morning_sensor_readings * 2)
 [2 4 6]
 ```
 
+## Array Shape and Data Type
+
+The shape of an array describes the number of elements in each dimension:
+
+```python
+import numpy as np
+
+matrix = np.array([[10, 20, 30],
+                   [40, 50, 60]])
+
+print(matrix.shape)
+print(matrix.dtype)
+print(matrix.sum(axis=0))
+print(matrix.sum(axis=1))
+```
+
+`shape` is `(2, 3)` for a 2-row, 3-column array. `sum(axis=0)` adds down the columns; `sum(axis=1)` adds across the rows.
+
+NumPy performs element-wise arithmetic only when the arrays have compatible shapes. This differs from Python list arithmetic, where `+` joins or concatenates lists instead of adding numbers element by element.
+
 ## Why Use NumPy?
 
 NumPy arrays are faster and more efficient than Python lists for mathematical work. They are commonly used in data science, machine learning, and engineering calculations.

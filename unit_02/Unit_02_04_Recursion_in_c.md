@@ -17,6 +17,53 @@
 
 ---
 
+## Designing a Recursive Solution
+
+Follow these checks for every recursive function:
+
+1. Identify the smallest answer that can be returned directly.
+2. Express the general problem using a smaller instance of itself.
+3. Ensure each recursive call makes progress toward the base case.
+4. Use iteration instead if the problem is deep or the recursive function repeats large subproblems.
+
+For factorial, `n == 0` is the base case and `n - 1` is the progress toward it:
+
+```c
+unsigned long long factorial(unsigned int n)
+{
+    if (n == 0) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+```
+
+Calling `factorial(4)` creates this call chain:
+
+```text
+factorial(4)
+factorial(3)
+factorial(2)
+factorial(1)
+factorial(0) -> 1
+return 1
+return 2
+return 6
+return 24
+```
+
+Recursion uses memory for each active call. Missing or unreachable base cases can cause infinite recursion and eventually a stack overflow.
+
+### Recursion versus Iteration
+
+| Use recursion | Use iteration |
+| --- | --- |
+| Problem naturally breaks into identical subproblems | A simple counter or condition controls the repetition |
+| Code should mirror a mathematical definition | Memory use should remain constant |
+| Problem depth is small | Input may be large or unknown |
+
+Fibonacci recursion is easy to read but repeatedly recalculates values. A loop is more efficient for the syllabus examples and for large `n`.
+
 ### Example: Factorial Using Recursion ($n!$)
 
 ```text

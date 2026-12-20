@@ -99,6 +99,56 @@ The final line demonstrates the optional bitwise AND operator.
 
 ---
 
+## Additional Concept: Short-circuit Evaluation
+
+In `&&` and `||`, C evaluates from left to right and may stop as soon as the final result is known:
+
+```c
+int battery = 10;
+
+if (battery > 0 && battery < 20) {
+    printf("The battery is low.\n");
+}
+
+int has_power = 1;
+int charge_complete = 0;
+
+if (has_power || charge_complete) {
+    printf("Charging is in progress or power is available.\n");
+}
+```
+
+For `&&`, evaluation stops when the left operand is false. For `||`, evaluation stops when the left operand is true. This matters for expressions that call functions or read values:
+
+```c
+int denominator = 0;
+
+if (denominator != 0 && (100 / denominator) > 1) {
+    printf("Division is valid.\n");
+}
+```
+
+Here, the division is never executed when `denominator` is zero.
+
+### Expression Trace
+
+For `10 + 5 * 2 / 4`, multiplication and division have higher precedence than addition:
+
+```text
+5 * 2 = 10
+10 / 4 = 2       // integer division
+10 + 2 = 12
+```
+
+Use parentheses when the intended grouping is not obvious: `(10 + 5) * 2 / 4`.
+
+### Common Mistakes
+
+* `=` assigns a value; `==` compares values.
+* In `if (x = 5)`, `x` is assigned `5` and the condition is true.
+* `&&` is logical AND; `&` is bitwise AND.
+* Integer division discards the fractional part.
+* Do not use `++` or `--` repeatedly on the same variable in one expression.
 
 ---
 

@@ -115,6 +115,30 @@ print(led_channels)
 
 Sets are useful when you need to remove duplicates.
 
+### Set operations
+
+Sets can also perform common membership comparisons:
+
+```python
+morning_channels = {1, 2, 3}
+evening_channels = {3, 4, 5}
+
+print(morning_channels & evening_channels)  # Common channels
+print(morning_channels | evening_channels)  # All distinct channels
+print(morning_channels - evening_channels)  # Channels in morning only
+```
+
+Use a set for unique membership or duplicate removal. Do not depend on set display order when printing or using the values.
+
+### Choosing a Data Structure
+
+| Structure | Ordered? | Mutable? | Typical use |
+| --- | :---: | :---: | --- |
+| List | Yes | Yes | Ordered collection that changes |
+| Tuple | Yes | No | Fixed pair or record |
+| Dictionary | Yes (in Python) | Yes | Name-to-value lookup |
+| Set | No | Yes | Unique values |
+
 ## Key Points
 
 * Lists are ordered and mutable.
