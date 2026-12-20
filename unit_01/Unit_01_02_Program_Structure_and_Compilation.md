@@ -160,6 +160,20 @@ The `%c` conversion reads the next character exactly, including whitespace. To s
 * **Flow:** Source (`.c`) $\rightarrow$ Compiler (`gcc`) $\rightarrow$ Object (`.o`) $\rightarrow$ Linker $\rightarrow$ Executable (`a.out` / `.exe`).
 * Syntax vs. Semantic checks take place during compilation.
 
+### Compilation Stages
+
+Compilation is not a single hidden step. A C source file passes through these stages:
+
+| Stage | Input | Output | Purpose |
+| --- | --- | --- | --- |
+| Preprocessor | `.c` | `.i` | Processes `#include`, `#define`, comments, and conditional directives |
+| Compiler | `.i` | `.s` | Checks syntax and types, then translates C to assembly |
+| Assembler | `.s` | `.o` / `.obj` | Converts assembly into machine-readable object code |
+| Linker | Object file plus libraries | `.exe` / `a.out` | Combines object code and library code into one executable |
+| Loader | Executable file | Running program | Loads the executable into memory and starts it at `main()` |
+
+The result of the first four stages is a file on disk. The loader is an operating-system component that runs the program. On Windows, GCC may produce `.exe`; on Linux, it commonly produces `a.out` or a named executable.
+
 ---
 
 ## 1.2.3 To Compile and Execute a C Program

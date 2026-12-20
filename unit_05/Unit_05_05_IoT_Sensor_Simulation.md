@@ -66,6 +66,50 @@ plt.show()
 Each run can produce different temperatures. The graph displays the five
 readings in the order they were generated.
 
+## Complete Generate → Store → Analyse → Plot Example
+
+This example combines the other Unit 5 topics. It generates readings, saves
+them to a CSV file, reads the values back, calculates NumPy statistics, and
+plots the readings.
+
+```python
+import csv
+import random
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+random.seed(7)
+temperatures = [round(random.uniform(20, 35), 1) for _ in range(5)]
+
+with open("sensor_readings.csv", "w", newline="") as file:
+    writer = csv.writer(file)
+    writer.writerow(["Measurement", "Temperature"])
+    for measurement, temperature in enumerate(temperatures, start=1):
+        writer.writerow([measurement, temperature])
+
+with open("sensor_readings.csv", "r", newline="") as file:
+    reader = csv.DictReader(file)
+    readings = np.array([float(row["Temperature"]) for row in reader])
+print("Readings:", readings)
+print("Average:", np.mean(readings))
+print("Minimum:", np.min(readings))
+print("Maximum:", np.max(readings))
+
+plt.plot(range(1, 6), readings, marker="o")
+plt.xlabel("Measurement")
+plt.ylabel("Temperature (°C)")
+plt.title("Simulated IoT Temperature Readings")
+plt.show()
+```
+
+This form of the mini-demo has four stages:
+
+1. **Generate** sample readings with `random`.
+2. **Store** each reading in `sensor_readings.csv`.
+3. **Analyse** the NumPy array with `np.mean()`, `np.min()`, and `np.max()`.
+4. **Plot** the readings with Matplotlib.
+
 ## Practice Tutorials
 
 1. Generate five random temperature readings and print them.

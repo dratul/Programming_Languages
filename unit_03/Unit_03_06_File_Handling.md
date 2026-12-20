@@ -17,6 +17,11 @@ Common file modes include:
 | `"r"` | Read an existing file |
 | `"w"` | Write a file; create it or replace its previous contents |
 | `"a"` | Append to a file, creating it if needed |
+| `"r+"` | Open an existing file for both reading and writing |
+| `"w+"` | Create a file for reading and writing; replace existing contents |
+| `"a+"` | Open or create a file for reading and appending |
+
+Add `b` for a binary file, for example `"rb"`, `"wb"`, or `"ab"`. Text files store readable characters and binary files store raw bytes. The basic modes above are enough for most first-year text-file programs.
 
 ## Writing and Reading a Text File
 
