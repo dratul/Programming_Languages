@@ -1,6 +1,6 @@
 # 5.3 What is *NumPy* ?
 
-NumPy is a Python library used for numerical computing. It provides efficient arrays and functions for mathematical operations. NumPy (Numerical Python) is a library for fast numerical computing. Its main object is the ndarray (ndimensional array): a grid of values of one data type stored together in memory, on which arithmetic works
+NumPy is a Python library used for numerical computing. It provides efficient arrays and functions for mathematical operations for fast numerical computing. Its main object is the ndarray (ndimensional array): a grid of values of one data type stored together in memory, on which arithmetic works
 element by element without writing loops.
 
 ## Installing NumPy
